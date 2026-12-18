@@ -1,0 +1,51 @@
+VOYFIN | EA2 E EA3
+
+1. TESTE ONLINE
+
+Abra https://voyfin-viagens-hlm.rickingcraft-6029.chatgpt.site
+A API está em https://voyfin-viagens-hlm.rickingcraft-6029.chatgpt.site/api/saude
+Cada navegador começa com seu próprio exemplo. Compartilhe o endereço acima com o professor. Um link de convite é diferente, pois dá acesso àquela viagem específica.
+Use dados fictícios e não exiba as chaves do navegador, convites ou senhas em gravações.
+
+2. PUBLIQUE O CÓDIGO NO GITHUB
+
+Extraia o ZIP. Faça o envio a partir das pastas limpas antes de instalar dependências.
+Entre na sua conta e abra https://github.com/new
+
+EA2    Nome sugerido voyfin-backend     Envie o conteúdo de backend.
+EA3    Nome sugerido voyfin-frontend    Envie o conteúdo de frontend.
+
+Para cada repositório, escolha Public e deixe desmarcada a criação de um README, pois os dois já têm esse arquivo. Crie o repositório. No repositório vazio, escolha “uploading an existing file”. Se houver arquivos, use “Add file” e “Upload files”.
+
+Arraste de uma vez os arquivos e subpastas que estão DENTRO da pasta correspondente. Mantenha a estrutura das subpastas. Confirme em “Commit changes”. Ao terminar, confira se package.json e src aparecem na página inicial de cada repositório. Guarde os dois endereços do GitHub. Evite enviar o ZIP, arquivos .env com segredos, dados, dist e node_modules. O arquivo .env.example contém apenas um modelo.
+
+Instruções do GitHub
+https://docs.github.com/pt/repositories/creating-and-managing-repositories/quickstart-for-repositories
+https://docs.github.com/pt/repositories/working-with-files/managing-files/adding-a-file-to-a-repository
+
+3. ENTENDA A INTEGRAÇÃO
+
+Quando se salva uma despesa, o React lê o formulário. ViagemDAO usa fetch para enviar o valor em centavos, quem pagou e quem vai dividir. A API verifica os participantes e grava a viagem. Em seguida, devolve o novo saldo e o React atualiza a tela.
+
+O servidor da demonstração usa Worker e D1 (SQLite). O código específico da hospedagem está em backend/hospedagem. A versão local usa Node.js, Express e SQLite. Também é possível usar MongoDB com Mongoose no Express. As três opções compartilham as regras em backend/src. Os arquivos README.md explicam cada parte.
+
+4. SE QUISER RODAR NO COMPUTADOR
+
+Com o Node.js 24 e o npm instalados, extraia o ZIP, abra o terminal dentro da pasta VoyFin e execute
+
+node iniciar.mjs
+
+No Windows também é possível abrir INICIAR.cmd. Aguarde a instalação inicial e a compilação. Acesse http://127.0.0.1:3001 e mantenha o terminal aberto. Para encerrar, pressione Ctrl+C. A primeira execução precisa de internet. Os dados locais ficam separados da demonstração publicada.
+
+Para programar com atualização da tela a cada alteração, abra dois terminais na pasta VoyFin.
+
+Terminal da API                     Terminal do React
+cd backend                          cd frontend
+npm ci                              npm ci
+npm run dev                         npm run dev
+
+Abra o endereço indicado pelo React. Para testar a API, entre em backend e execute npm test.
+
+5. FINALIZE A ENTREGA
+
+Grave uma apresentação de 10 a 15 minutos e publique no YouTube com acesso para o professor. No modelo de entrega, substitua os três campos entre colchetes pelos links do vídeo e dos dois repositórios. Confira os dois links de implantação e compartilhe o documento para leitura. Abra todos os links em janela anônima para conferir o acesso antes de entregar o link do documento na atividade.
