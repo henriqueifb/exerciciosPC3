@@ -1,6 +1,0 @@
-CREATE TABLE IF NOT EXISTS viagens (
-  id TEXT PRIMARY KEY,
-  codigo TEXT NOT NULL UNIQUE,
-  versao INTEGER NOT NULL,
-  conteudo TEXT NOT NULL
-);
