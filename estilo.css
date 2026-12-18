@@ -1,0 +1,482 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f5f7fb;
+}
+html {
+  scroll-padding-top: 98px;
+}
+a,
+button {
+  touch-action: manipulation;
+}
+:focus-visible {
+  outline: 3px solid #5374ff;
+  outline-offset: 3px;
+}
+.estrutura.ant-layout {
+  min-height: 100vh;
+}
+.topo.ant-layout-header {
+  position: fixed;
+  z-index: 20;
+  top: 0;
+  width: 100%;
+  height: 74px;
+  background: #fff;
+  border-bottom: 1px solid #dfe5ef;
+  padding: 0 5%;
+}
+.faixa,
+.miolo {
+  width: 90%;
+  max-width: 1040px;
+  margin: auto;
+}
+.faixa {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #162240;
+  font-size: 22px;
+  letter-spacing: -0.85px;
+  font-weight: 760;
+}
+.marca:hover {
+  color: #3655de;
+}
+.marca img {
+  width: 37px;
+}
+.faixa nav {
+  margin-left: 55px;
+  width: 385px;
+}
+.faixa .ant-menu-horizontal {
+  line-height: 72px;
+  border-bottom: 0;
+  font-weight: 540;
+  color: #4d5b72;
+}
+.faixa .ant-menu .ant-menu-item .anticon {
+  font-size: 17px;
+}
+.local {
+  margin-left: auto;
+  background: none;
+  cursor: pointer;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font: inherit;
+  line-height: 1.5;
+  color: #5c6b82;
+  font-weight: 500;
+  padding: 7px 0;
+}
+.local .anticon:first-child {
+  font-size: 18px;
+  color: #5366aa;
+}
+.local .anticon:last-child {
+  font-size: 10px;
+}
+.aviso-local {
+  margin: 0;
+  max-width: 240px;
+}
+.miolo.ant-layout-content {
+  margin: 74px auto 0;
+}
+.introducao {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 37px 0 25px;
+}
+.introducao > div {
+  min-width: 0;
+}
+h1,
+h2,
+p {
+  margin: 0;
+}
+h1 {
+  font-size: 30px;
+  letter-spacing: -1px;
+  font-weight: 710;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+.introducao p {
+  font-size: 15px;
+  color: #5d6b82;
+  line-height: 1.6;
+  margin-top: 6px;
+}
+.ant-segmented {
+  background: #e8ecf4;
+  padding: 4px;
+  font-weight: 520;
+  color: #50617b;
+}
+.ant-segmented .ant-segmented-item-label {
+  line-height: 37px;
+  padding-inline: 16px;
+}
+.ant-segmented .ant-segmented-item-selected {
+  color: #2b49c9;
+  box-shadow: 0 1px 4px #17244918;
+  font-weight: 610;
+}
+.ant-segmented .anticon {
+  font-size: 16px;
+}
+.ant-segmented-disabled .ant-segmented-item-selected {
+  color: #344c82;
+}
+.miolo .ant-card {
+  box-shadow: 0 2px 5px #14265804;
+  border-color: #e0e5ee;
+  margin-bottom: 20px;
+}
+.miolo .ant-card .ant-card-body {
+  padding: 24px 28px 8px;
+}
+h2 {
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+  line-height: 1.2;
+  font-weight: 670;
+  letter-spacing: -0.44px;
+  gap: 11px;
+  margin-bottom: 20px;
+}
+.icone {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: #eef1ff;
+  color: #3655de;
+  display: inline-grid;
+  place-items: center;
+  font-size: 20px;
+}
+.grade {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 22px;
+}
+.c2 {
+  grid-column: span 2;
+}
+.c3 {
+  grid-column: span 3;
+}
+.c4 {
+  grid-column: span 4;
+}
+.c5 {
+  grid-column: span 5;
+}
+.c6 {
+  grid-column: span 6;
+}
+.c7 {
+  grid-column: span 7;
+}
+.ant-picker {
+  width: 100%;
+}
+.ant-form-vertical .ant-form-item-label {
+  padding: 0 0 6px;
+}
+.ant-form-item .ant-form-item-label > label {
+  font-size: 14px;
+  font-weight: 540;
+}
+.ant-input[readonly] {
+  background: #f4f6fb;
+}
+.cabecalho-endereco,
+.cabecalho-telefones {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+.cabecalho-endereco [role='status'] {
+  margin-top: 9px;
+  color: #647591;
+}
+.consultado {
+  color: #167455;
+  font-weight: 550;
+}
+.telefone {
+  display: grid;
+  grid-template-columns: minmax(86px, 1fr) 4fr auto;
+  column-gap: 18px;
+}
+.telefone > button {
+  margin-top: 28px;
+}
+.cabecalho-telefones .ant-btn {
+  padding: 0;
+}
+.ant-btn.pesquisar {
+  min-width: 25px;
+  width: 25px;
+  height: 25px;
+  font-size: 17px;
+  color: #3655de;
+}
+.aviso {
+  margin-bottom: 15px;
+}
+.acoes,
+.acoes-tabela {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: flex-end;
+}
+.ant-form > .acoes {
+  margin-top: 21px;
+}
+.acoes .ant-btn {
+  height: 45px;
+  padding-inline: 21px;
+}
+.rodape.ant-layout-footer {
+  padding: 32px 18px 24px;
+  text-align: center;
+  color: #63728a;
+  font-size: 13px;
+}
+.rodape span {
+  margin: 0 5px;
+}
+.filtros {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+.filtros > .ant-input-affix-wrapper {
+  max-width: 350px;
+}
+.filtros .ant-input-prefix {
+  margin-right: 9px;
+  color: #60718e;
+}
+.acoes-tabela {
+  gap: 3px;
+  justify-content: center;
+}
+.acoes-tabela .botao-icone,
+.acoes-tabela .ant-btn {
+  font-size: 17px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  width: 34px;
+  height: 36px;
+  border-radius: 8px;
+}
+.botao-icone:hover {
+  background: #edf2ff;
+}
+.identidade {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  overflow-wrap: anywhere;
+}
+.identidade span {
+  font-size: 13px;
+  color: #596983;
+}
+.ant-table-cell,
+.ant-descriptions-item-content {
+  overflow-wrap: anywhere;
+}
+.detalhes .ant-card .ant-card-body {
+  padding-bottom: 25px;
+}
+.detalhes .ant-descriptions .ant-descriptions-row > th {
+  padding-bottom: 4px;
+}
+.detalhes .ant-descriptions-item-content {
+  font-weight: 530;
+}
+@media (max-width: 960px) {
+  .faixa nav {
+    margin-left: 22px;
+    width: 330px;
+  }
+  .grade {
+    column-gap: 16px;
+  }
+  .miolo {
+    width: 94%;
+  }
+  .miolo .ant-card .ant-card-body {
+    padding-inline: 20px;
+  }
+  .introducao p {
+    font-size: 14px;
+    max-width: 380px;
+  }
+  .ant-segmented .ant-segmented-item-label {
+    padding-inline: 11px;
+  }
+}
+@media (max-width: 767px) {
+  .topo.ant-layout-header {
+    padding: 0 14px 0 7px;
+    height: 62px;
+  }
+  .miolo.ant-layout-content {
+    margin-top: 62px;
+    width: calc(100% - 30px);
+  }
+  .faixa .ant-btn {
+    margin-right: 6px;
+  }
+  .marca {
+    font-size: 20px;
+    gap: 6px;
+  }
+  .marca img {
+    width: 31px;
+  }
+  .local {
+    font-size: 13px;
+  }
+  .introducao {
+    align-items: stretch;
+    flex-direction: column;
+    padding: 24px 0 18px;
+    gap: 16px;
+  }
+  .introducao h1 {
+    font-size: 25px;
+  }
+  .introducao p {
+    max-width: 100%;
+  }
+  .filtros {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .filtros > .ant-input-affix-wrapper {
+    max-width: none;
+  }
+  .ant-segmented .ant-segmented-item {
+    flex: 1;
+    min-width: 0;
+  }
+  .ant-segmented .ant-segmented-item-label {
+    padding-inline: 2px;
+    font-size: 13px;
+  }
+  .miolo .ant-card .ant-card-body {
+    padding: 17px 16px 5px;
+  }
+  .miolo .ant-card {
+    margin-bottom: 15px;
+  }
+  .miolo .listagem .ant-card-body {
+    padding-inline: 10px;
+  }
+  .miolo .ant-table-wrapper td.ant-table-cell,
+  .miolo .ant-table-wrapper th.ant-table-cell {
+    padding: 12px 7px;
+  }
+  .grade {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 12px;
+  }
+  .grade > .ant-form-item {
+    grid-column: span 2;
+    margin-bottom: 15px;
+  }
+  .grade > .dupla {
+    grid-column: span 1;
+  }
+  h2 {
+    font-size: 17px;
+    margin-bottom: 16px;
+    gap: 9px;
+  }
+  .icone {
+    width: 32px;
+    height: 32px;
+    font-size: 18px;
+  }
+  .telefone {
+    column-gap: 10px;
+    grid-template-columns: 72px 1fr auto;
+  }
+  .cabecalho-telefones .ant-btn {
+    font-size: 13px;
+    height: 34px;
+  }
+  .cabecalho-endereco [role='status'] {
+    font-size: 12px;
+  }
+  .acoes {
+    gap: 8px;
+  }
+  .acoes .ant-btn {
+    flex: 1;
+    padding-inline: 8px;
+    font-size: 13px;
+  }
+  .acoes-tabela {
+    gap: 0;
+  }
+  .acoes-tabela .ant-btn,
+  .acoes-tabela .botao-icone {
+    width: 31px;
+    min-width: 31px;
+  }
+  .rodape.ant-layout-footer {
+    font-size: 12px;
+  }
+}
+@media (max-width: 370px) {
+  .local > span:not(.anticon),
+  .local .anticon:last-child,
+  .ant-segmented-item-icon {
+    display: none;
+  }
+  .cabecalho-telefones {
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+    gap: 0;
+  }
+  .cabecalho-telefones h2 {
+    margin-bottom: 0;
+  }
+  .acoes {
+    flex-wrap: wrap;
+  }
+}
